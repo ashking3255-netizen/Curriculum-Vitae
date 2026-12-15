@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Aashish Jha</title>
+        <link rel="stylesheet"  href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <style>
+            .profile-photo{
+                width: 150px;
+                height: 150px;
+                border-radius: 50%;
+                object-fit: cover;
+                border: 4px solid white;
+            }
+
+            textarea{
+                min-height: 120px;
+            }
+            @media(max-width: 650px){
+                .profile-photo{
+                    width: 125px;
+                    height: 125px;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="header-content">
+                <div class="header-text">
+                    <p class="eyebrow">CURRICULUM VITAE</p>
+                    <h1>Aashish Jha</h1>
+                    <p class="headline">Computer Enginerring Student</p>
+                    <div class="contact-line">
+                        <span>
+                            <i class="fa-solid fa-envelope"></i> jhaa31247@gmail.com
+                        </span>
+                             <span>
+                            <i class="fa-solid fa-phone"></i> +977-9810322080
+                        </span>
+                             <span>
+                            <i class="fa-solid fa-location-dot"></i> Janakpur,Nepal
+                        </span>
+                    </div>
+                </div>
+                <img src="image.jpeg" alt="Aashish Jha" class="profile-photo" style="object-position: center;">
+            </div>
+        </header>
+        <main class="container">
+            <section class="cv-section">
+                <h2>
+                    <i class="fa-solid fa-bullseye"></i> Carrer Objective
+                </h2>
+                <p>
+                    I am Computer Enginerring Student interested in Web development and Cybersecurity.I want to improve skills through practical projects and develop useful software solutions.
+                </p>
+            </section>
+            <section class="cv-section">
+                <h2>
+                    <i class="fa-solid fa-graduation-cap"></i> Education
+                </h2>
+                <div class="table-wrap">
+                    <table>
+                        <tr>
+                            <th>School/College</th>
+                            <th>Level</th>
+                            <th>Year</th>
+                            <th>Major</th>
+                        </tr>
+                     <tr>
+                        <td>V.S. Niketan Secondary School</td>
+                        <td>SEE</td>
+                        <td>2020</td>
+                        <td>General Education</td>
+                    </tr>
+
+                    <tr>
+                        <td>Chelsea International Academy</td>
+                        <td>+2</td>
+                        <td>2022</td>
+                        <td>Science</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sagarmatha Engineering College</td>
+                        <td>Bachelor</td>
+                        <td>2024 - Present</td>
+                        <td>Electronics and Computer Engineering</td>
+                    </tr>
+
+                    </table>
+                </div>
+            </section>
+            <section class="cv-section">
+                <h2>
+                    <i class="fa-solid fa-laptop-code"></i>Skills
+                </h2>
+                <ol>
+                    <li>HTML and CSS</li>
+                    <li>Python Fundamentals</li>
+                    <li>Git and Github Basics</li>
+                </ol>
+            </section>
+            <section class="cv-section">
+                <h2>
+                    <i class="fa-solid fa-diagram-project"></i>Projects/Experience
+                </h2>
+                <dl>
+                    <dt><strong>Student Management System</strong></dt>
+                    <dd>A web based project designed to manage Student records,including adding,updating, searching and displaying student information <br>
+                    <strong>Role:</strong>Developer</dd><br>
+                    <dt><strong>Student Community Activities </strong></dt>
+                    <dd>Participating in student activities and helping organize educational and community events.<br>
+                    <strong>Role:</strong>Vice President,NTBNS</dd>
+                </dl>
+            </section>
+            <section class="cv-section two-column">
+                <div>
+                    <h2>
+                        <i class="fa-solid fa-lightbulb"></i> Hobbies & Interests
+                    </h2>
+                    <ul>
+                        <li>Learning new technologies</li>
+                        <li>Building projects</li>
+                        <li>Exploring Cybersecurity</li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>
+                        <i class="fa-solid fa-language"></i>Languages
+                    </h2>
+                    <ul>
+                        <li>Maithili</li>
+                        <li>Nepali</li>
+                        <li>English</li>
+                    </ul>
+                </div>
+            </section>
+            <section class="cv-section">
+                <h2>
+                    <i class="fa-solid fa-paper-plane"></i> Response Form
+                </h2>
+                <form class="response-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                         <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number:</label>
+                         <input type="phone" id="phone" name="phone" placeholder="Enter your phone number" >
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Meassage:</label>
+                         <textarea id="message" name="message" placeholder="Write your message..........." required></textarea>
+                    </div>
+                    <button type="submit">Submit</button>
+                </form>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <p>&copy; 2026 Aashish Jha.All Rights Reserved.</p>
+        </footer>
+    </body>
+
+</html>
